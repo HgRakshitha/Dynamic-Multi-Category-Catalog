@@ -1,0 +1,122 @@
+[
+  {
+    "itemname": "Kia Sonet",
+    "category": "Cars",
+    "image": "/images/kia.png",
+    "itemprops": [
+      { "label": "Color", "value": "Pewter Olive" },
+      { "label": "Engine", "value": "1.2L Kappa" },
+      { "label": "RPM", "value": "6000" },
+      { "label": "Capacity", "value": "5 Seater" }
+    ]
+  },
+  {
+    "itemname": "iPhone 16 Pro",
+    "category": "Phones",
+    "image": "/images/iphone.png",
+    "itemprops": [
+      { "label": "Lens Type", "value": "Tetraprism Telephoto" },
+      { "label": "Screen Size", "value": "6.3-inch" },
+      { "label": "Battery", "value": "3577 mAh" }
+    ]
+  },
+  {
+    "itemname": "Tesla Model 3",
+    "category": "Cars",
+    "image": "/images/tesla.png",
+    "itemprops": [
+      { "label": "Range", "value": "341 miles" },
+      { "label": "0-60 mph", "value": "5.8s" },
+      { "label": "Top Speed", "value": "125 mph" }
+    ]
+  },
+  {
+    "itemname": "MacBook Pro M3",
+    "category": "Computers",
+    "image": "https://images.unsplash.com/photo-1724859234679-964acf07b126?q=80&w=870&auto=format&fit=crop",
+    "itemprops": [
+      { "label": "Processor", "value": "Apple M3 Max" },
+      { "label": "RAM", "value": "36GB" },
+      { "label": "Display", "value": "Liquid Retina XDR" }
+    ]
+  },
+  {
+    "itemname": "Ducati Panigale V4",
+    "category": "Bikes",
+    "image": "/images/ducati.png",
+    "itemprops": [
+      { "label": "Engine", "value": "Desmosedici Stradale" },
+      { "label": "Displacement", "value": "1103 cc" },
+      { "label": "Power", "value": "215.5 hp" }
+    ]
+  },
+  {
+    "itemname": "Sony A7 IV",
+    "category": "Cameras",
+    "image": "/images/sony.png",
+    "itemprops": [
+      { "label": "Sensor", "value": "33MP Full-Frame" },
+      { "label": "Video", "value": "4K 60p" },
+      { "label": "Autofocus", "value": "Real-time Eye AF" }
+    ]
+  },
+  {
+    "itemname": "Dell XPS 15",
+    "category": "Computers",
+    "image": "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?q=80&w=1032&auto=format&fit=crop",
+    "itemprops": [
+      { "label": "CPU", "value": "Intel Core i9" },
+      { "label": "Storage", "value": "1TB SSD" },
+      { "label": "Display", "value": "OLED 4.5K" }
+    ]
+  },
+  {
+    "itemname": "Royal Enfield Himalayan",
+    "category": "Bikes",
+    "image": "/images/himalayan.png",
+    "itemprops": [
+      { "label": "Torque", "value": "40 Nm" },
+      { "label": "Gearbox", "value": "6 Speed" },
+      { "label": "Ground Clearance", "value": "230 mm" }
+    ]
+  },
+  {
+    "itemname": "Samsung Galaxy S24 Ultra",
+    "category": "Phones",
+    "image": "/images/samsung.png",
+    "itemprops": [
+      { "label": "Zoom", "value": "100x Space Zoom" },
+      { "label": "Stylus", "value": "S-Pen Included" },
+      { "label": "Display", "value": "QHD+ Dynamic AMOLED" }
+    ]
+  },
+  {
+    "itemname": "Lamborghini Revuelto",
+    "category": "Cars",
+    "image": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=80&w=870&auto=format&fit=crop",
+    "itemprops": [
+      { "label": "Hybrid", "value": "V12 PHEV" },
+      { "label": "Power", "value": "1001 hp" }
+    ]
+  },
+  {
+    "itemname": "Canon EOS R5",
+    "category": "Cameras",
+    "image": "/images/canon.png",
+    "itemprops": [
+      { "label": "Sensor", "value": "45MP Full-Frame" },
+      { "label": "Video", "value": "8K RAW" },
+      { "label": "Stabilization", "value": "8-stop IBIS" }
+    ]
+  },
+  {
+    "itemname": "Fujifilm X-T5",
+    "category": "Cameras",
+    "image": "/images/fujifilm.png",
+    "itemprops": [
+      { "label": "Sensor", "value": "40MP APS-C" },
+      { "label": "Video", "value": "6.2K 30p" },
+      { "label": "Design", "value": "Retro Dial Controls" }
+    ]
+  }
+]
